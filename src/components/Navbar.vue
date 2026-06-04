@@ -26,6 +26,13 @@ const handleLogout = async () => {
       <div class="flex items-center gap-6">
         <!-- Đã đăng nhập -> Hiện Tên & Nút Đăng xuất -->
         <template v-if="authStore.isAuthenticated">
+        <!-- Link Lịch sử đặt vé -->
+          <router-link
+            :to="{ name: 'my-tickets' }"
+            class="text-gray-300 hover:text-white text-sm font-medium mr-2 transition-colors"
+          >
+            Vé của tôi
+          </router-link>
           <span class="text-gray-300 text-sm">
             Xin chào, <span class="text-purple-400 font-semibold">{{ authStore.user?.name }}</span>
           </span>

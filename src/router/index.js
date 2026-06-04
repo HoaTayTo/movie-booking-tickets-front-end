@@ -32,6 +32,17 @@ const router = createRouter({
       component: () => import('@/views/BookingView.vue'),
       // Đánh dấu trang này yêu cầu bắt buộc đăng nhập (requiresAuth)
       meta: { requiresAuth: true }
+    },
+    {
+      path: '/vnpay/return',
+      name: 'vnpay-return',
+      component: () => import('@/views/VNPayReturnView.vue'),
+    },
+    {
+      path: '/my-tickets',
+      name: 'my-tickets',
+      component: () => import('@/views/MyTicketsView.vue'),
+      meta: { requiresAuth: true }
     }
   ],
 })
